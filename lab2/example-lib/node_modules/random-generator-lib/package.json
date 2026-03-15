@@ -1,0 +1,8 @@
+{
+  "name": "random-generator-lib",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "author": "Головня Олександр",
+  "license": "MIT"
+}

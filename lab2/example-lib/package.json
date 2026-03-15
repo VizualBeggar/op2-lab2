@@ -1,0 +1,8 @@
+{
+  "name": "example-app",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "random-generator-lib": "file:../random-lib"
+  }
+}
